@@ -1,3 +1,6 @@
+
+// LOGIN SYSTEM
+
 const loginForm = document.getElementById("loginForm");
 
 if (loginForm) {
@@ -38,7 +41,18 @@ if (loginForm) {
 
 }
 
-document.querySelector('.profile').innerText = "M"
+
+// PROFILE
+
+const profile = document.querySelector(".profile");
+
+if (profile) {
+    profile.innerText = "M";
+}
+
+
+// BALANCE VISIBILITY
+
 const balance = document.getElementById("balance");
 const eyeButton = document.getElementById("eyeButton");
 
@@ -60,9 +74,11 @@ if (balance && eyeButton) {
 
 }
 
+
+// LOGOUT SYSTEM
+
 const logoutBtn =
     document.getElementById("logoutBtn");
-
 
 if (logoutBtn) {
 
